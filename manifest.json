@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Mini Console",
+  "version": "1.0.0",
+  "description": "Popup 内的迷你控制台，支持 lodash / dayjs / moment",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "48": "icons/logo.png",
+    "128": "icons/logo.png"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "sandbox": {
+    "pages": ["sandbox.html"]
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self';"
+  }
+}
